@@ -1,0 +1,136 @@
+{
+  "definition": "simulated client outcomes on a fixed GigSim job set; rates over submitted proposals",
+  "source_rows": [
+    "evals/results/proposal_eval_gemma_v8_gemma_rows.jsonl"
+  ],
+  "overall": {
+    "jobs": 30,
+    "submitted": 20,
+    "replies": 6,
+    "hires": 0,
+    "reply_rate": 0.3,
+    "reply_rate_ci95": [
+      0.1455,
+      0.519
+    ],
+    "hire_rate": 0.0,
+    "hire_rate_ci95": [
+      -0.0,
+      0.1611
+    ],
+    "connects_spent": 150,
+    "connects_per_reply": 25.0
+  },
+  "by_persona": {
+    "data_analyst": {
+      "jobs": 10,
+      "submitted": 8,
+      "replies": 3,
+      "hires": 0,
+      "reply_rate": 0.375,
+      "reply_rate_ci95": [
+        0.1368,
+        0.6943
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3244
+      ],
+      "connects_spent": 54,
+      "connects_per_reply": 18.0
+    },
+    "fullstack_dev": {
+      "jobs": 10,
+      "submitted": 6,
+      "replies": 2,
+      "hires": 0,
+      "reply_rate": 0.3333,
+      "reply_rate_ci95": [
+        0.0968,
+        0.7
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3903
+      ],
+      "connects_spent": 55,
+      "connects_per_reply": 27.5
+    },
+    "ml_engineer": {
+      "jobs": 10,
+      "submitted": 6,
+      "replies": 1,
+      "hires": 0,
+      "reply_rate": 0.1667,
+      "reply_rate_ci95": [
+        0.0301,
+        0.5635
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3903
+      ],
+      "connects_spent": 41,
+      "connects_per_reply": 41.0
+    }
+  },
+  "by_category": {
+    "ai_ml": {
+      "jobs": 10,
+      "submitted": 6,
+      "replies": 1,
+      "hires": 0,
+      "reply_rate": 0.1667,
+      "reply_rate_ci95": [
+        0.0301,
+        0.5635
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3903
+      ],
+      "connects_spent": 41,
+      "connects_per_reply": 41.0
+    },
+    "data_analytics": {
+      "jobs": 10,
+      "submitted": 8,
+      "replies": 3,
+      "hires": 0,
+      "reply_rate": 0.375,
+      "reply_rate_ci95": [
+        0.1368,
+        0.6943
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3244
+      ],
+      "connects_spent": 54,
+      "connects_per_reply": 18.0
+    },
+    "web_dev": {
+      "jobs": 10,
+      "submitted": 6,
+      "replies": 2,
+      "hires": 0,
+      "reply_rate": 0.3333,
+      "reply_rate_ci95": [
+        0.0968,
+        0.7
+      ],
+      "hire_rate": 0.0,
+      "hire_rate_ci95": [
+        0.0,
+        0.3903
+      ],
+      "connects_spent": 55,
+      "connects_per_reply": 27.5
+    }
+  }
+}
