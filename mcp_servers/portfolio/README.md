@@ -9,14 +9,14 @@ retrieval, matches job requirements to evidence, and checks a drafted proposal c
 Requires [uv](https://docs.astral.sh/uv/). No clone needed:
 
 ```bash
-uvx --from git+https://github.com/awwab-03/gigbid gigbid-portfolio-mcp --stdio --portfolio /path/to/my_portfolio
+uvx --from git+https://github.com/rayyankhan33/gigbid gigbid-portfolio-mcp --stdio --portfolio /path/to/my_portfolio
 ```
 
 To try it on the bundled synthetic persona, clone the repo and run from its root (the sample personas live in
 `data/personas/`):
 
 ```bash
-git clone https://github.com/awwab-03/gigbid && cd gigbid
+git clone https://github.com/rayyankhan33/gigbid && cd gigbid
 uvx --from . gigbid-portfolio-mcp --stdio --portfolio data/personas/ml_engineer
 ```
 
@@ -29,7 +29,7 @@ embeds the portfolio once; the embeddings are cached in `<portfolio>/.gigbid_cac
 {
   "gigbid-portfolio": {
     "command": "uvx",
-    "args": ["--from", "git+https://github.com/awwab-03/gigbid", "gigbid-portfolio-mcp", "--stdio",
+    "args": ["--from", "git+https://github.com/rayyankhan33/gigbid", "gigbid-portfolio-mcp", "--stdio",
              "--portfolio", "/path/to/my_portfolio"]
   }
 }
